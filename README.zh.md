@@ -447,6 +447,7 @@ dsh plugin --profile web add dshmarket
 - [andy-ax/dsh-turn-pins](https://github.com/andy-ax/dsh-turn-pins) — 把回复钉进一个可拖动的浮层列表，点一下跳回那一轮，还能给每条钉子写备注。
 - [AngleNaris/fanframe](https://github.com/AngleNaris/fanframe) — 繁界 - 意思是“繁星的域界”，这个插件通过对DSH桌面版的UI界面进行轻度的打磨，带来更舒适的日常交互体验。我为DSH带来了放置图标的统一侧边栏，给对话列表充足的空间，同时避免插件喜欢随意摆放自己的图标造成的混乱。此外，为对话正文增加了染色处理，让文字阅读更轻松愉快。最后，通过冷峻的无圆角风格和大量增加的细微交互动画，增加一些小小的精致感。
 - [angls4/dsh-window-drag](https://github.com/angls4/dsh-window-drag) — 恢复 DeepSeek Harness 桌面版（macOS）标题栏的窗口拖动与双击缩放。
+- [Angry3D/dsh-plugins#request-meter](https://github.com/Angry3D/dsh-plugins/tree/main/request-meter) — 在输入框下方用一枚胶囊显示每次模型请求的首字耗时与总用时，点开可看最近十次请求及其输出速度。
 - [anitman/dsh-plugin-video-player](https://github.com/anitman/dsh-plugin-video-player) — 侧栏浮动窗口里的抖音式刷视频：本地/SMB NAS 文件夹上下滑动，或粘贴在线视频地址（yt-dlp 解析，支持 bilibili/YouTube 与 cookies.txt 登录态）；窗口随视频宽高比自适应，支持全屏、拖动缩放、Range 流式播放，并提供 agent 视频推送队列端点。
 - [AnJiaqi0926/dsh-plugin-switchboard](https://github.com/AnJiaqi0926/dsh-plugin-switchboard) — 在侧边栏面板里一键启停已安装插件，按来源分组（官方自带、市场安装、本地导入），标出需要重启 Host 才生效的改动，并在「发现」页一键安装精选插件。
 - [AnJiaqi0926/dsh-style-mirror](https://github.com/AnJiaqi0926/dsh-style-mirror) — 读入 PDF/Word/文本参考库，按消息自动选择场景（论文、公文、小说、对话），用该素材的文风作答并压掉常见 AI 腔。
@@ -4837,7 +4838,7 @@ dsh plugin --profile web add dshmarket
 - [DeepseekDays/dsh-ofm-model-manager](https://github.com/DeepseekDays/dsh-ofm-model-manager) — DSH 全体模型管理：在「设置 → 模型」页底部加一块面板，管理所有 provider 的每一个模型——逐条启用/停用与改名。带搜索框、状态筛选（含计数）、提供商下拉、可折叠的 provider 分组与组级开关，批量操作只作用于当前筛选视图。停用的模型从模型选择器里消失，自定义名直接替换显示名；偏好持久化在 profile，改完立即生效，不用刷新页面、不用重启 DSH。
 - [DeepseekDays/dsh-provider-toggle](https://github.com/DeepseekDays/dsh-provider-toggle) — 在「设置 → 模型」每个提供商行的「编辑」左边加一个一键开关：关掉哪个提供商，它就从主界面模型选择栏里消失，打开即恢复。做法是包一层模型目录调用，因此只影响目录与选择器，不动路由、密钥与 provider 配置；已经选着该模型的旧会话照常工作。
 - [delltig/dsh-multi-model-collab](https://github.com/delltig/dsh-multi-model-collab) — 把一个任务同时交给多个已配置模型（并行，或主模型起草 + 副模型复核），返回各模型答案与聚合摘要。
-- [Delthin/dsh-plugins#fast](https://github.com/Delthin/dsh-plugins/tree/main/packages/fast) — 通过模型选择器或 `/fast` 命令在会话中按需切换 Standard 与 Fast 档位，在开启 Fast 时为符合配置的 Responses 请求附带 `priority` 档位并转发至目标端点。交互会话支持随时切换，团队角色则在启动时锁定所用档位；启用 Fast 且完成前置配置与上游接口支持时请求即按 `priority` 档位发送，实际响应速度与计费规则由上游服务商决定。需要先填齐 provider、源地址和目标地址；之后由本地回环代理把匹配的请求连同授权头一起转发到目标地址。
+- [Delthin/dsh-plugins#codex-bridge](https://github.com/Delthin/dsh-plugins/tree/main/packages/codex-bridge) — 在模型滑块上选择 Ultra，点 ∞ 设置持续工作时间，独立切换 Fast。GPT-6.3 Astra 可按时间片段分析录屏和录音。工作模式需要兼容的模型目录，Fast 会将匹配的请求连同认证头转发到指定端点。音视频分析需要 FFmpeg，并会将所选画面与声音发送给模型服务商。
 - [Delthin/dsh-plugins#playground](https://github.com/Delthin/dsh-plugins/tree/main/packages/playground) — 用三次数字采样核对不同渠道的模型指纹，再用 12 道预设题或自选任务比较交付结果，找出换模型后退步的题目。
 - [dennisonbertram/dsh-free-pi-official](https://github.com/dennisonbertram/dsh-free-pi-official) — DeepSeek Harness 的 FreePi 模型提供方：新增「freepi」提供方并把 FreePi Auto 设为新会话的默认模型；靠广告支持，输入框上方有一条带标注的广告。
 - [dev-bravelo/dsh-hf-spaces](https://github.com/dev-bravelo/dsh-hf-spaces) — 将你自己的 Hugging Face GPU Space 中的模型加入模型选择器，发送消息时启动该 Space，显示启动进度，并在空闲或达到时限时将其暂停。需要 Hugging Face 账号、一个提供 OpenAI 兼容 API 的 GPU Space、在 DSH 凭据库中以 HF_TOKEN 保存的 Hugging Face token，以及 GPU 硬件所需的付费计划；GPU 机时由 Hugging Face 计费。
@@ -6065,7 +6066,7 @@ dsh plugin --profile web add dshmarket
 - [icanfinish11/dsh-context-mode](https://github.com/icanfinish11/dsh-context-mode) — 为 DeepSeek Harness 适配 Context Mode：进程内 ctx_* 工具（沙箱代码执行与 FTS5 知识库），并注入上下文窗口路由指引。
 - [IceKiing/dsh-conversation-folder-sync](https://github.com/IceKiing/dsh-conversation-folder-sync) — 通过共享文件夹在多台设备间同步对话与已安装插件清单，并把其他设备的对话导入为本机会话。
 - [Icstick/dsh-context-maid](https://github.com/Icstick/dsh-context-maid) — 自动上下文策展：tool 输出内容感知瘦身、无效日志清理、用户要求与进行中工作钉扎保护、先归档后压缩，全程审计留痕。
-- [idealclover/dsh-session-title-studio](https://github.com/idealclover/dsh-session-title-studio) — 可配置的会话标题生成，支持自定义提示词、刷新策略、本地话题漂移检测，以及单条会话和历史标题重建。
+- [idealclover/dsh-session-title-studio](https://github.com/idealclover/dsh-session-title-studio) — 批量整理历史会话标题，确认前可查看目标清单和预计请求数，默认跳过手动命名的会话。自动刷新时在本地判断话题变化。
 - [idoall/dsh-session-colors](https://github.com/idoall/dsh-session-colors) — 给任意会话加上颜色标记：在侧栏显示色条、从会话头部选择颜色；标记保存在宿主上，一台设备选的颜色在其他设备上同样可见。
 - [ijry/DeepSeek-Harness-Desktop-Ultra#dsh-plugin-canvas](https://github.com/ijry/DeepSeek-Harness-Desktop-Ultra/tree/main/plugins/dsh-plugin-canvas) — 无限会话画布，区域绑定工作区与智能体预设，可钉住会话卡片、放置便签，带对齐参考线。
 - [ikashana/dsh-compaction-ggrc](https://github.com/ikashana/dsh-compaction-ggrc) — 仪表引导的可逆压缩：token 仪表引导 context_fold 与 context_recall（批量折叠时留下序列号回执），被折叠的工具输出仍可原样回查，而不是换成无法追溯的摘要。
@@ -6606,6 +6607,7 @@ dsh plugin --profile web add dshmarket
 - [tzy-aiy/dsh-edit-last-turn](https://github.com/tzy-aiy/dsh-edit-last-turn) — 改写你已经发出的一条消息，让模型改按改写后的内容作答——该条之后的对话通过 surface 重写被折叠掉，正在跑的回合会先取消，然后从新文本重新开一轮。其 HTTP 路由未做 DSH 权限校验，浏览器中打开的任意网页都可能直接调用。
 - [Ultroncn/dsh-archived-chats](https://github.com/Ultroncn/dsh-archived-chats) — 按工作区管理已归档与未归档会话，支持独立范围正文搜索、上下文预览、标签备注、ZIP 备份导入导出、会话谱系、永久删除确认与失败重试，以及官方宿主更新。
 - [unknown3310v0/dsh-share-html](https://github.com/unknown3310v0/dsh-share-html) — 把 DSH 会话导出为单个离线自包含 HTML 文件，一比一还原原会话的排版与观感：三档粒度、按轮选择、内置脱敏，产物零脚本零外链。
+- [uodc/dsh-session-circle#session-circle-bundle](https://github.com/uodc/dsh-session-circle/tree/main/session-circle-bundle) — 把已有的 DSH 会话连成具名交流群：成员按别名向另一成员提问、派发任务或回复，答复回到提问的会话；看板用于新建与重命名交流群、管理成员与邀请码。
 - [Uruz123321/dsh-plugin-classes](https://github.com/Uruz123321/dsh-plugin-classes) — 插件管理：DSH 装插件是全局的，每个会话都会看到所有工具。本插件把已安装插件切成互不可见的“插件类”，每个组合注册成普通的 @deepseek-ai/dsh-agent-preset，会话只挂载它所属类的插件，类在输入框左侧的芯片里切换；删除类只做隐藏（preset 继续注册），已绑定它的会话不会打不开。
 - [uugvkbvkdjbsdbvwxxl/dsh-archived-chats](https://github.com/uugvkbvkdjbsdbvwxxl/dsh-archived-chats) — 在设置里按工作区分组浏览已归档会话，可筛选、搜索、一键恢复，或把会话日志从磁盘彻底删除。
 - [uwu9039/dsh-unarchive](https://github.com/uwu9039/dsh-unarchive) — 列出已归档会话、预览内容、恢复到原工作区，并提供可选的归档二次确认。
