@@ -8532,6 +8532,7 @@ dsh plugin --profile web add dshmarket
 - [liuhange789/dsh-remote-headless-bridge](https://github.com/liuhange789/dsh-remote-headless-bridge) — 让 DSH 跑在服务器上，通过 HTTP API 触发隔离会话、获取结果。Bearer 鉴权+限流+优雅关闭，不绑定云服务，适合 CI、定时任务与外部系统集成。
 - [liuhange789/dsh-report-summarizer](https://github.com/liuhange789/dsh-report-summarizer) — 报工照片、领料单本地OCR，自动生成车间生产日报和CSV；支持中文数字、千分位、两栏表单，图片不出本机。
 - [liuhange789/dsh-supplier-reconciler](https://github.com/liuhange789/dsh-supplier-reconciler) — 将送货单、发票和采购订单按单号或供应商、金额、日期容差匹配，标出漏发票、金额差异等例外。
+- [liuhange789/dsh-toolgate-plus](https://github.com/liuhange789/dsh-toolgate-plus) — 会话阶段感知的动态工具准入插件 — 判断探索/编辑/调试阶段，并在切换时给出一行建议。
 - [liuhange789/dsh-wechat-deal-logger](https://github.com/liuhange789/dsh-wechat-deal-logger) — 把粘贴的微信聊天片段整理成结构化交易备忘，存入本地 SQLite，并支持按关键词检索。
 - [liuhange789/party-eco-agent](https://github.com/liuhange789/party-eco-agent) — 面向党建引领街道产业生态场景的轻量规则工具：生成企业画像卡片、按品类与数量匹配供需、规整政策记录字段（不解析原文）、按优先级给出诉求处理人角色与预计天数；不调用任何外部系统。
 - [LiuJiaCheng11/dsh-postman](https://github.com/LiuJiaCheng11/dsh-postman) — 用 9 个工具在 dsh 里管理 Postman 云端集合——列出、浏览、新增（单个或批量）、修改、删除接口，导出或整体覆盖集合。
@@ -10516,6 +10517,7 @@ dsh plugin --profile web add dshmarket
 - [lihua12345670-jpg/dsh-bili-audio](https://github.com/lihua12345670-jpg/dsh-bili-audio) — 在 DSH Web 界面挂一个悬浮播放条，粘贴 BV 号或链接就能听 B 站视频的声音，带队列、进度与倍速，并由宿主反向代理绕开 CDN 的 Referer 校验。
 - [litterbit/dsh-plugin-moss-tts](https://github.com/litterbit/dsh-plugin-moss-tts) — 用 MOSS-TTS-Nano-100M 的 C++ CPU 引擎朗读 Harness 回复：完全离线、不需要 API key，一键下载引擎并用发布页的 sha256sums.txt 校验，回复定稿自动朗读、每条回复也能单独朗读，边合成边播放。权重只装一份，与同项目的命令行和网页试听台共用。仅限 Windows x64，因为引擎只提供该平台的版本。
 - [LIU118117/dsh-voice](https://github.com/LIU118117/dsh-voice) — 给 AI 加上声音：带情绪的语音合成（有 ChatTTS 用 ChatTTS，否则回退 edge-tts）和唱歌模式，生成 mp3 并可用 ffplay 本机播放。需本机安装 Python 3.10+ 与 edge-tts（ChatTTS 及其模型缓存可选）、ffmpeg/ffplay，并把 cordis.patch.yml 里的 pythonPath/ffmpegPath/ffplayPath 改成你自己的安装路径。
+- [liuhange789/dsh-audio-transcribe](https://github.com/liuhange789/dsh-audio-transcribe) — 本地 whisper.cpp 音频转文字：会议录音、访谈、语音备忘录直接变可分析文本，音频不出本机，零第三方 API。
 - [ljz970803/dsh-voice-wake](https://github.com/ljz970803/dsh-voice-wake) — DSH 本地语音唤醒。先说唤醒词，听到提示音后说内容，自动发进 DSH 会话；默认本地识别，音频不落盘。需要 DSH 语音输入服务（speechToText）可用。
 - [lol9706262-source/dsh-cover](https://github.com/lol9706262-source/dsh-cover) — 一句话翻唱：取源或直接用本地文件、分轨、自动定调、经 Applio 跑 RVC 换声、对齐人声、混出三档、过闸门再导出——九个阶段、三个工具、零 npm 依赖；需要本机装好 Applio（含 Python、ffmpeg、yt-dlp）、一个音色模型和一块 CUDA 显卡。
 - [lonelycrab888/dsh-meeting-anywhere](https://github.com/lonelycrab888/dsh-meeting-anywhere) — 在 DeepSeek Harness 中录制会议，在本地区分说话人，使用 DeepSeek ASR 转写，并生成 Markdown 会议纪要。支持按说话人回听，还能把历史转写引用到当前对话中继续追问。
@@ -14243,6 +14245,7 @@ dsh plugin --profile web add dshmarket
 - [kenryu42/cc-safety-net](https://github.com/kenryu42/cc-safety-net) — 执行前守卫，在工具调用运行前拦截破坏性 Git 与文件系统命令，以及对 SSH 密钥、.env 等机密文件的访问。
 - [kevindawn11-hash/dsh-cookie-guard](https://github.com/kevindawn11-hash/dsh-cookie-guard) — 把 DSH 桌面端 dsh-auth-* 会话 cookie 的寿命压到 7 天，避免它们越积越多撑爆请求头、导致启动时报 HTTP 431。
 - [keyblues/dsh-fofatoto](https://github.com/keyblues/dsh-fofatoto) — 在对话里做 FOFA 网络空间测绘：查看账号额度、执行查询语句，并把全量结果按时间游标深翻页导出为 CSV／JSON／TXT 落到会话工作区；被时间预算或上游报错中断的 CSV／TXT 导出可凭游标续写同一文件，已拉取的行不丢。结果以对话卡片展示（语句、命中数、文件路径），API Key 在插件页保存到 Harness 凭据库。
+- [kidding458/dsh-verify](https://github.com/kidding458/dsh-verify) — 给 DSH 智能体的「事后验证层」。AI 说「做完了」之后，它站到外面去核：文件字节与 SHA-256 对不对、匿名请求的状态码与正文、评论在游客视角下看不看得见。
 - [kipozannaki/DSH-PDR-Plugin](https://github.com/kipozannaki/DSH-PDR-Plugin) — 运行时插件防火墙，仅覆盖经其启动器启动的会话（DSH Desktop 桌面应用注入不进去，不在覆盖范围）：插件发起的文件、网络、子进程调用会归属到发起它的插件，并用该插件自己声明的需求去衡量——本职范围内的行为零打扰，越出声明才被记录。归因是尽力而为，不是保证：覆盖不到的调用退回 host，不会被记到别的插件头上。附带装前体检卡（能力面、红线组合、PASS/WARN/BLOCK）、越界判定、可选的执行前拦截（含 credential-exfil 规则）、更新 diff 与隔离子进程试装、SARIF/CSV 审计导出与多源汇总。数据只存本机，无遥测；webhook 默认关闭。
 - [kk732/local-reverse](https://github.com/kk732/local-reverse) — 静态体检 Android APK：包信息、签名、权限、加固与打包器特征、dex 类与字符串，并能调用 jadx/apktool 导出源码。
 - [kl998/dsh-privacy-guard](https://github.com/kl998/dsh-privacy-guard) — 在模型读取工具结果与用户消息之前，把身份证号、手机号、邮箱、银行卡号、护照号、密钥与中文标签字段替换为占位符。会话一旦读取文档类文件、收到图片或命中规则，就停止上传会话日志并扣留遥测 ledger 记录；重启恢复的会话会重新标记，并在首条消息提示一次。图片内文字与无标签正文不做脱敏，模型请求本身仍携带脱敏后的内容。
