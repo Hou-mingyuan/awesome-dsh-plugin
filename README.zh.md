@@ -1628,7 +1628,7 @@ dsh plugin --profile web add dshmarket
 - [lihongxu0221/dsh-workspace-browser](https://github.com/lihongxu0221/dsh-workspace-browser) — 替换出厂侧边栏工作区浏览器，补上最近会话、可添加额外源文件夹的项目编辑器，以及置顶、重命名、派生和归档行操作。
 - [lihongxu0221/dsh-workspace-ui](https://github.com/lihongxu0221/dsh-workspace-ui) — 工作区与会话 UI 增强：最近会话、项目源文件夹、分区、输入预测与历史、主题、设置工作台和移动端布局。
 - [liiii9527/dsh-workspace-projects](https://github.com/liiii9527/dsh-workspace-projects) — 工作区项目面板：列出目录的体量、活跃度与 git 摘要，可打开文件夹、定位会话、移入回收区或彻底删除。
-- [lijianbin2/dsh-keynav](https://github.com/lijianbin2/dsh-keynav) — DSH 网页端的键盘导航：Ctrl+↑/↓ 在左侧栏插件区里切换，Alt+↑/↓ 在当前工作区的会话间切换，Alt+Home/End 跳到该列表的第一个/最后一个会话，Ctrl+J 把光标送回消息输入框，空输入框 ↑/↓ 召回已发送消息文字，Ctrl+M 打开官方模型选择器并把所选模型同步到当前工作区的全部会话。Windows 上 Host 半边还会注册系统级 Ctrl+Alt+D 显示或隐藏 DSH 窗口；热键可配置，辅助进程随 Host 退出。
+- [lijianbin2/dsh-keynav](https://github.com/lijianbin2/dsh-keynav) — DSH 网页端的键盘导航：Ctrl+↑/↓ 在左侧栏插件区里切换，Alt+↑/↓ 在当前工作区的会话间切换，Alt+Home/End 跳到该列表的第一个/最后一个会话，Ctrl+J 把光标送回消息输入框，空输入框 ↑/↓ 召回已发送消息文字，Ctrl+M 打开官方模型选择器并把所选模型同步到当前工作区的全部会话，Ctrl+F 在当前对话里打开查找条、回车在已渲染文本的命中间跳转。Windows 上 Host 半边还会注册系统级 Ctrl+Alt+D 显示或隐藏 DSH 窗口；热键可配置，辅助进程随 Host 退出。
 - [lijinhao315/dsh-question-index](https://github.com/lijinhao315/dsh-question-index) — 提问索引：在会话右侧按序展示你提过的问题列表，可收起；点击某条即可把会话滚动跳转到对应位置。打开会话自动索引全部历史提问并本地持久保存；点击更早的提问会按需翻页加载后跳转。
 - [likaileave/dsh-direct-open](https://github.com/likaileave/dsh-direct-open) — 左键以系统默认程序打开交付文件、改动文件行和对话中的文件提及；右键接管方式可选：全部接管、只接管原生没有菜单的、或完全不接管。仅桌面端可用：Web 端没有系统打开能力，点击仍交给 DSH 原生行为。
 - [LilisTech/dsh-sidebar-quote](https://github.com/LilisTech/dsh-sidebar-quote) — 在 DSH 右侧栏里划选文字，引用或评论都以一枚可点击的药丸送进输入框；被引用的原文在文档里留下高亮，评论药丸之后还能再打开修改。
@@ -2848,6 +2848,7 @@ dsh plugin --profile web add dshmarket
 - [wzn16/dsh-task-capsule](https://github.com/wzn16/dsh-task-capsule) — 会话 header 常驻任务胶囊（圆点颜色分态、点击跳转、多任务下拉），任务完成、出错、等待确认时弹通知卡，支持合成提示音与可选系统通知。
 - [wzsx150/dsh-session-speed-pill](https://github.com/wzsx150/dsh-session-speed-pill) — 在每轮回复的操作行里增加显示解码速度（用量右侧），可以显示这一轮回复的时间构成与速度：回答耗时、首字延迟、解码输出、预填充、速度区间与总用量等。设置 → 通用 另有「始终显示消息操作行」开关，可以始终显示所有对话消息的操作行。
 - [wzz3034026545/dsh-rule-manager](https://github.com/wzz3034026545/dsh-rule-manager) — 在设置面板统一管理 DSH 规则：编辑全局/项目 AGENTS.md，或由 LLM 自动拆分粘贴的规则为分层 AGENTS.md 与技能。
+- [x01Jin/dsh-auto-i18n](https://github.com/x01Jin/dsh-auto-i18n) — 将 DeepSeek Harness 界面中的外文文本自动翻译为英文，支持可选的 Gemini 质量优化处理，并提供专用设置页面。
 - [x25hhr/dsh-annotations](https://github.com/x25hhr/dsh-annotations) — 在对话里拖选文字按「重要 / 疑问 / 否定 / 补充」做注释：原文保留同色色块，点注释可跳回原文，也可一键汇总插入输入框。
 - [x2802490130-prog/dsh-client-ui-writing](https://github.com/x2802490130-prog/dsh-client-ui-writing) — Web 客户端「写作」面板：项目分卷与统计、书库与全文检索、设定演化版本链 diff、线索 SVG 图谱，仅在写作预设会话显示。
 - [xacetr/dsh-composer-drawer](https://github.com/xacetr/dsh-composer-drawer) — 把输入框里的插件芯片收成一个开关按钮，展开后在输入行下方铺成一条横向滚动条；卡片改成雾透毛玻璃让壁纸透出来，模型选择器与原生控件保持原位。
@@ -4022,6 +4023,7 @@ dsh plugin --profile web add dshmarket
 - [xiaweiliang060035/dsh-opencode-go-usage](https://github.com/xiaweiliang060035/dsh-opencode-go-usage) — 悬浮组件实时显示 OpenCode Go 各 key 用量（滚动/每周/每月），限流预警，自动发现 key 池。
 - [Xidong-AI/dsh-rate-limiter](https://github.com/Xidong-AI/dsh-rate-limiter) — 按 provider 令牌桶主动限速，超限请求在发出前延迟排队而非失败，避免触发上游 429。
 - [xie-tj/dsh-token-usage-ledger](https://github.com/xie-tj/dsh-token-usage-ledger) — 为 DeepSeek Harness 提供持久化 token 用量账本和 Web Usage 仪表盘。
+- [xiezhengdong/dsh-model-usage](https://github.com/xiezhengdong/dsh-model-usage) — 监控 DSH 流经的每一次模型调用（含自定义模型接入），记录提供方、模型、token 用量、时延与调用结果；右侧栏提供实时用量面板，并注册 model_usage 工具供代理查询。
 - [Xigong93/dsh-spend-meter](https://github.com/Xigong93/dsh-spend-meter) — 侧栏常驻显示 DeepSeek 余额、今日 token 与估算花费、峰谷时段，点开可按会话看消耗；可设每日预算，到顶后暂停 DeepSeek 模型调用。
 - [xinghe-1018/dsh-token-plan-quota](https://github.com/xinghe-1018/dsh-token-plan-quota) — 跟随当前模型供应商的额度徽标：DeepSeek、千问 Token Plan、阿里云费用中心取官方真值，Moonshot / OpenRouter 已接官方端点但字段未用真 Key 核对；其余只报本实例实测。
 - [xobexo/dsh-smart-scenario-router](https://github.com/xobexo/dsh-smart-scenario-router) — 根据对话场景选择模型，并在请求失败时按候选链进行回退。
@@ -9238,6 +9240,7 @@ dsh plugin --profile web add dshmarket
 - [tachec/dsh-mcp-manage](https://github.com/tachec/dsh-mcp-manage) — 统一管理当前 DSH 中的 MCP 服务器：对 stdio 或 Streamable HTTP 服务器做新增、修改、删除、热启停、探测和重启，查看静态接入行，可读取其他agent工具中的 MCP 客户端导入配置，并可选地在左侧栏添加快捷入口。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
 - [Taler97/dsh-rollback](https://github.com/Taler97/dsh-rollback) — 文件变更回滚：捕获 write/edit 工具调用的改前映像（git blob 或快照），通过面向模型的 rollback_files 工具或 /rollback 命令还原。
 - [tan000tan/dsh-solidworks](https://github.com/tan000tan/dsh-solidworks) — 通过 MCP 服务器把 DeepSeek Harness 接入本机 SolidWorks，默认只读模式，高风险操作逐次确认。
+- [tao1020/dsh-ones](https://github.com/tao1020/dsh-ones) — 在 DSH 侧栏面板里浏览和更新 ONES 工作项：按类型、状态、负责人、模块和创建时间筛选，查看详情与评论、复制带来源标记的引用，并按 ONES 工作流改状态。
 - [taoqizhang55-code/stockproof#dsh-plugin](https://github.com/taoqizhang55-code/stockproof/tree/main/dsh-plugin) — 通过 stockproof MCP 服务（Python 3.10+，需先 pip install "stockproof\[mcp,cn]"；A 股/港股数据需 Python 3.11+）为 DSH 提供美股、A 股、港股研究工具：带出处的新闻、财报和公告解读，涨跌原因解释，全市场 A 股选股，用不偷看未来的历史数据回测想法的量化实验室（近两年数据锁定），持仓体检和本地网页看板；共 23 个工具。
 - [taoziliyouchong/dsh-plc-decode](https://github.com/taoziliyouchong/dsh-plc-decode) — 在 DSH 里读工控工程——把 CoDeSys `.project`、台达 `.dvp`（两者需本机 PATH 里有 Python 3.9+）、西门子 S7-200 SMART `.smart/.smartlib`，以及触摸屏工程（WinCC flexible SMART `.hmismart`、繁易 `.fsprj`、欧姆龙 `.nbp`、MCGS `.mcp`、威纶通 `.emtp/.exob`、台达 DIAScreen `.dpa`）解码成可读报告与结构化表，另带新旧对比、地址体检、元素级读写判定与连线还原。
 - [taoziliyouchong/dsh-premise-trace](https://github.com/taoziliyouchong/dsh-premise-trace) — 前提追溯：拆开一件事的成立条件，回答它为什么变成现在这样、靠什么撑着、下一步会变成什么——交付一张逐条标好的条件表。
@@ -10197,7 +10200,7 @@ dsh plugin --profile web add dshmarket
 - [Byton-Patrica/dsh-super-image](https://github.com/Byton-Patrica/dsh-super-image) — 通过两个独立配置的 OpenAI Images 兼容或 ComfyUI 后端并行生成图像，比较候选图并可选择融合。视觉比较需要 DSH 中有支持图像输入的模型；没有时候选图只列出、不打分。
 - [CAI-MH/dsh-gpt-image](https://github.com/CAI-MH/dsh-gpt-image) — 控制已登录的网页版 ChatGPT 生成图片并下载到本地。
 - [Casual05/dsh-image-reference](https://github.com/Casual05/dsh-image-reference) — 改写发往模型的历史图片：较早的图片换成只读附件路径、视觉模型生成的描述和可选小缩略图，最近一轮用户消息里的图片原样保留；会话日志不被修改，描述在后台生成，需要核对细节时仍可用 read_image 重看可访问的附件。
-- [catodm/dsh-sendcomfy](https://github.com/catodm/dsh-sendcomfy) — 把 ComfyUI 接进 DeepSeek Harness：侧边栏面板列出服务器上的工作流、模型与运行记录，12 个 comfy_* 工具让会话模型自己挑工作流、传提示词并覆盖任意参数（步数、CFG、随机种子、分辨率、模型）后出图；服务器工作流按需加载，无需导入。
+- [catodm/dsh-sendcomfy](https://github.com/catodm/dsh-sendcomfy) — 把 ComfyUI 接进 DeepSeek Harness（Windows / macOS / Linux 通吃）：侧边栏面板列出服务器上的工作流、模型与运行记录，12 个 comfy_* 工具让会话模型自己挑工作流、传提示词并覆盖任意参数（步数、CFG、随机种子、分辨率、模型）后出图；服务器工作流按需加载，无需导入。
 - [cctv2333/dsh-vidlens](https://github.com/cctv2333/dsh-vidlens) — 按人看片的顺序取样，而不是下载整片：先元数据与章节，再按时间码抽帧看画面、字幕优先转录（平台没有字幕才走本地 ASR）、AudioSet 527 类声音事件标签与高赞评论——21 个工具共用一个磁盘缓存，并带跨进程锁。需要 Python 3.10+、ffmpeg 与 vidlens 包（pip install vidlens-mcp）；缺依赖时回给你的是两种修法，而不是一句 ImportError。
 - [charovo0059/dsh-model-vision](https://github.com/charovo0059/dsh-model-vision) — 补上 DSH「获取可用模型」漏记的视觉能力，让能看图的模型不再被当成纯文本，并在模型名后标出「可看图」。
 - [chddydwd/dsh-eye](https://github.com/chddydwd/dsh-eye) — 给 DeepSeek Harness 装一双「看得见刚才」的眼睛：屏幕帧按内存环保留最近约 45 秒，能倒带「刚才发生了什么」、按格子回取 1:1 原像素；读窗口文字走 Windows 无障碍接口（不是 OCR 猜）；按名字找控件只报坐标、从不代点；隐私打码让所有给出去的图一起挡。仅支持 Windows，全程本机、不上传。它的 HTTP 路由没有 DSH 的访问检查，浏览器里打开的网页可以调用它们。
